@@ -1,0 +1,7 @@
+url: https://github.com/wdwy045131451/dsh-go-plugin-bun
+name: wdwy045131451/dsh-go-plugin-bun
+category: dev
+icon: https://raw.githubusercontent.com/wdwy045131451/dsh-go-plugin-bun/main/icon-180.png
+description:
+  en: Detect, install and use the Bun runtime in the dsh-go phone app, with a status strip and a runtime panel that installs Bun on one tap and copies common commands such as bun run, bun install, bun test and bun upgrade.
+  zh: 在 dsh-go 手机 App 里检测、安装并使用 Bun 运行时，带状态条和运行时面板，可一键安装 Bun，并一键复制 bun run、bun install、bun test、bun upgrade 等常用命令。
